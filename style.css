@@ -1,0 +1,219 @@
+
+/* style.css */
+:root {
+  --primary: #1e3a8a;
+  --secondary: #facc15;
+  --bg: #f8fcf9;
+  --card-bg: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: #0f172a;
+}
+
+header {
+  background: linear-gradient(135deg, var(--primary), #0f172a);
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+main {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.table {
+  display: grid;
+  grid-template-columns: 70px 1fr 100px;
+  align-items: center;
+  gap: 1rem;
+}
+
+
+.table.header {
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+.rank {
+  font-size: 1.4rem;
+  font-weight: 800;
+  text-align: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.08);
+}
+
+.logo img {
+  max-width: 80%;
+  max-height: 80%;
+  object-fit: contain;
+}
+
+.team-name {
+  font-weight: 600;
+}
+
+.points {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.top1 { border-left: 6px solid #d4af37; }
+.top1 .rank { background: #fff7e6; color: #d4af37; box-shadow: inset 0 0 0 2px #d4af37; }
+.top2 { border-left: 6px solid #c0c0c0; }
+.top2 .rank { background: #f8fafc; color: #94a3b8; box-shadow: inset 0 0 0 2px #c0c0c0; }
+.top3 { border-left: 6px solid #cd7f32; }
+.top3 .rank { background: #fff4ec; color: #cd7f32; box-shadow: inset 0 0 0 2px #cd7f32; }
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+.card {
+  position: relative;
+  padding-right: 4rem; /* réserve l’espace pour la flèche */
+}
+.evolution {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  pointer-events: none;
+}
+
+.evolution.up {
+  color: #16a34a;
+}
+
+.evolution.down {
+  color: #dc2626;
+}
+/* Responsive pour mobile */
+@media (max-width: 768px) {
+  .table {
+    grid-template-columns: 50px 1fr 80px;
+    gap: 0.75rem;
+    padding: 0.5rem;
+  }
+
+  .rank {
+    width: 32px;
+    height: 32px;
+    font-size: 1.1rem;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .logo img {
+    max-width: 90%;
+    max-height: 90%;
+  }
+
+  .team-name {
+    font-size: 0.9rem;
+  }
+
+  .points {
+    font-size: 1rem;
+  }
+
+  .card {
+    padding: 0.75rem;
+    padding-right: 3rem;
+  }
+
+  .evolution {
+    right: 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  header {
+    padding: 1.5rem 0.75rem;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  footer {
+    padding: 1rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Pour les très petits écrans (optionnel) */
+@media (max-width: 480px) {
+  .table {
+    grid-template-columns: 40px 1fr 60px;
+  }
+
+  .team-name {
+    font-size: 0.85rem;
+  }
+
+  .points {
+    font-size: 0.9rem;
+  }
+}
+
